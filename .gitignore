@@ -1,7 +1,6 @@
 .venv/
+.idea/
 __pycache__/
 *.pyc
 .DS_Store
-.idea/
-.vscode/
-node_modules/
+dataset/
