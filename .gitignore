@@ -9,3 +9,7 @@ dataset/
 *.mp4
 *.mov
 *.m4a
+svm_bundle.joblib
+svm_model.joblib
+dataset/
+.venv/
